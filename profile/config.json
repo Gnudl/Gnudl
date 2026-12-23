@@ -1,0 +1,116 @@
+{
+  "username": "Gnudl",
+  "shortName": "GNUDL",
+  "fullName": "Dang Long Ngu",
+  "role": "Aspiring Data Analyst & IT Student @ HUIT",
+  "location": "Ho Chi Minh City, Vietnam",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "building data analytics portfolio & GreenShip research paper",
+      "date": "today"
+    },
+    {
+      "message": "sharpening SQL, Power BI DAX & Python EDA workflows",
+      "date": "this week"
+    },
+    {
+      "message": "shipped iCDID 2027 abstract & recruitment manager suite",
+      "date": "last month"
+    },
+    {
+      "message": "started Software Engineering & Data Analytics at HUIT",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "SQL", "icon": "sql" },
+    { "name": "Power BI", "icon": "powerbi" },
+    { "name": "Excel", "icon": "excel" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "vscode" },
+    { "name": "Matplotlib", "icon": "matplotlib" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" }
+  ],
+  "projects": [
+    {
+      "name": "GreenShip_STEP4",
+      "url": "https://github.com/Gnudl/GreenShip_STEP4",
+      "description": "Weather-adaptive green maritime route optimization using a hybrid Crayfish-RIME algorithm for iCDID 2027.",
+      "language": "Python",
+      "tags": ["optimization", "research", "python"]
+    },
+    {
+      "name": "recruitment_system",
+      "url": "https://github.com/Gnudl/recruitment_system",
+      "description": "Recruitment management app with Tkinter GUI, JSON storage, authentication, and job crawling.",
+      "language": "Python",
+      "tags": ["tkinter", "crawler", "json"]
+    },
+    {
+      "name": "De_Tai_23",
+      "url": "https://github.com/Gnudl/De_Tai_23",
+      "description": "Desktop and CLI recruitment manager with modular models, services, unit tests, and reports.",
+      "language": "Python",
+      "tags": ["desktop", "cli", "reports"]
+    },
+    {
+      "name": "GreenShip_STEP3",
+      "url": "https://github.com/Gnudl/GreenShip_STEP3",
+      "description": "Experimental pipeline and maritime dataset processing for green shipping route evaluation.",
+      "language": "Python",
+      "tags": ["data", "maritime", "analytics"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@gnudl",
+      "url": "https://instagram.com/Gnudl",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Gnudl",
+      "url": "https://github.com/Gnudl",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/Gnudl",
+      "url": "https://www.linkedin.com/in/Gnudl",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "dangngu6a1",
+      "url": "mailto:dangngu6a1@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F2F8FF",
+      "border": "#C7DDF7",
+      "text": "#071626",
+      "secondary": "#4A6580",
+      "squares": ["#E1EFFC", "#A6D4FF", "#4DA8FF", "#0080FF", "#0046B8"]
+    },
+    "dark": {
+      "card": "#070D17",
+      "border": "#142642",
+      "text": "#ECF6FF",
+      "secondary": "#7E9BB8",
+      "squares": ["#0D1B2E", "#0E3A6E", "#0066CC", "#00B4FF", "#5CE1FF"]
+    }
+  }
+}
